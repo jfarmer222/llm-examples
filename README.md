@@ -17,6 +17,13 @@ Current examples include:
 - LangChain PromptTemplate
 - Chat with user feedback
 
+## Assortment Management Skill Pack
+
+`assortment/` holds a portable skill pack for furniture assortment work — line
+sheet intake, GBB ladder auditing, margin modeling, vendor spec briefs, and line
+review decks. Stdlib-only Python, runs in Claude Code, loads into OpenWork or any
+MCP-compatible agent. See [`assortment/README.md`](assortment/README.md).
+
 ## Demo App
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://llm-examples.streamlit.app/)
