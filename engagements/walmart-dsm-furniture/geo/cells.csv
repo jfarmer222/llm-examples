@@ -1,0 +1,12 @@
+cell_id,sector,cell_name,cities_or_areas,zips_seed,status,why_this_cell
+W1,West,Waukee-Adel growth frontier,"Waukee, Adel, Van Meter","50263,50003",seed,Fastest % growth in metro (R-009); new-household furniture demand
+W2,West,West Des Moines-Jordan Creek,"West Des Moines","50265,50266",seed,Specialty and premium home corridor K-JORD
+W3,West,Clive-Urbandale,"Clive, Urbandale, Windsor Heights","50325,50322,50323,50311",seed,Destination node: Homemakers K-DOUG and NFM Clive K-HICK
+N1,North,Ankeny,"Ankeny","50021,50023",seed,Largest raw growth projected (R-010); Slumberland Ankeny
+N2,North,Johnston-Grimes-Polk City,"Johnston, Grimes, Polk City","50131,50111,50226",seed,Owner-occupied growth; test whether it is served by West or North stores
+E1,East,Altoona-Bondurant-Pleasant Hill,"Altoona, Bondurant, Pleasant Hill, Mitchellville","50009,50035,50327,50317",seed,Bondurant +30% 2020-25 (R-009); thin furniture retail (Hypothesis)
+S1,South,South Des Moines,"Des Moines south side","50315,50320,50321",seed,Value-seeking households; Big Lots exit (R-006); K-ARMY corridor
+S2,South,Norwalk-Indianola-Carlisle,"Norwalk, Indianola, Carlisle","50211,50125,50047",seed,Growth plus long drive to West destination (Hypothesis)
+C1,Core,Downtown-west core,"Downtown, Drake, Beaverdale, west side","50309,50310,50312,50314",seed,Renters and multifamily: small-space and online-led demand (Hypothesis)
+C2,Core,North and east side,"Highland Park, east side","50313,50316",seed,Value-seeking households; lease-to-own exposure (Hypothesis)
+RX,Region,Outer ring towns,"Ames, Newton, Pella, Oskaloosa, Knoxville, Boone, Perry, Winterset",various,seed,Walmart is often the nearest big box; contested by Ames showroom (R-005)
