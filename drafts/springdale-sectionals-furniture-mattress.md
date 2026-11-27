@@ -1,8 +1,53 @@
 # DRAFT — Sectional Sofas, Furniture & Mattresses in Springdale, AR
 
 > STATUS: DRAFT — NOT FOR PUBLICATION. Human review required.
-> FLAGGED CLAIMS: see block inserted at top by fact-check pass.
 > Bracketed `[CASA: …]` = store fact to fill from owners. `[S#]` = source tag (strip before publishing).
+
+## Flagged claims (fact-check 2026-11-27)
+
+**Summary:** 7 sources checked. 3 support the draft as worded (S1, S3, S6), 3 only partly (S2, S5, S7), and 1 could not be fetched (S4). About 20 claims are unsourced. The biggest risks are the "no-credit-needed financing" wording and the delivery promises in the meta description, the H2 and the intro, none of which has a placeholder.
+
+### (A) Unsourced / not supported claims
+
+| Claim | Location | Verdict | Fix |
+|---|---|---|---|
+| Meta: "Delivery across NWA, no-credit-needed financing options, and help picking the right fit" | Page metadata | UNSOURCED, implied promise | Fill from owners or cut. Don't call lease-to-own "financing": Acima states its lease "is not a loan, credit, or financing" (S6). |
+| Intro names Springdale, Rogers, Bentonville, Fayetteville, Lowell, Siloam Springs | Intro | UNSOURCED, implied service area | Tie to confirmed delivery towns, or say "shoppers around NWA". |
+| H2 "Delivery across Northwest Arkansas" | Delivery | UNSOURCED, implied promise | Keep only if owners confirm towns; else "Delivery". |
+| "Premier Casa offers no-credit-needed options" | Financing | UNSOURCED, legal risk | Placeholder comes after an assertion; rewrite as "[CASA: options]". Avoid "no credit needed" unless the partner's own terms say exactly that. Owner/legal check on Arkansas lease-to-own. |
+| H2 "Financing without the fine-print surprise" | Financing | Implied promise / legal risk | Neutral heading: "How payment plans work". |
+| "A sectional is the biggest piece most homes buy" | Sectionals | UNSOURCED | "One of the biggest pieces you'll buy." |
+| Chaise side "the most common ordering mistake" | Sectionals step 3 | UNSOURCED | "A common mistake." |
+| L/U/modular descriptions; modular "easier to carry through tight doors" | Sectionals step 3 | UNSOURCED, low risk | Hedge ("often easier"). |
+| Taller → deeper seats; shorter → shallower | Sectionals step 4 | Partly in S1 | Cite [S1]; reword "shorter" half to S1's "shallower seats support upright sitting". |
+| Performance fabrics clean with water/mild soap | Fabric | UNSOURCED product claim | Hedge or cite a specific line's spec sheet. |
+| Leather / tight-weave claims | Fabric | UNSOURCED | Hedge ("tends to") or cite a care guide. |
+| Cleaning codes W, S, W/S, X | Fabric | UNSOURCED (real codes) | Add source or define each code. |
+| Sleep-position table | Mattresses | UNSOURCED | "Many sleepers find…" or cite Sleep Foundation (fetch blocked). |
+| Bulky-item pickup rules | Delivery | UNSOURCED | Link each city's sanitation page or cut. |
+| Deferred interest "charged back to day one" | Financing | UNSOURCED, supportable | Cite CFPB: https://www.consumerfinance.gov/ask-cfpb/i-got-a-credit-card-promising-no-interest-for-a-purchase-if-i-pay-in-full-within-12-months-how-does-this-work-en-40/ ; drop "installment loan" from that line. |
+| "Lease-to-own: not a loan" | Financing | Untagged; S6 supports | Move [S6] tag here; attribute quote to Acima or generalize if partner differs. |
+| FAQ "Usually [fits], because sectionals arrive as separate pieces" | FAQ | UNSOURCED | "Often, because most sectionals come in pieces, but large sections can still be tight." |
+| RAF/LAF naming convention | FAQ | UNSOURCED (hedged) | Keep hedge or cite a manufacturer diagram. |
+| "Performance fabric or leather, in a tight weave, with a W or W/S code" | FAQ | UNSOURCED; leather has no weave/code | "Performance fabric with a W or W/S code and tight weave, or leather if scratches are acceptable." |
+
+### (B) Sourced claims
+
+| Claim | Source | Verdict |
+|---|---|---|
+| L-shaped 100–120 in per side, 36–40 in deep | S1 | SUPPORTED |
+| Overall lengths 94–156 in "across all shapes" | S2 | PARTIAL — Wayfair says "many sectionals"; reword. |
+| 30–36 in walkways; 14–18 in to coffee table | S3 | SUPPORTED |
+| Seat depth 21–23 in | S1 | SUPPORTED |
+| Trials ≥3–4 months; returns often 30 days | S4 | COULD NOT FETCH (403) — check by hand. |
+| 16 CFR 1633, on/after July 1, 2007, label | S5 | PARTIAL — standard and label supported; date not in S5 or eCFR §1633.1; rule also covers renovated mattresses. Confirm date in 71 FR 13498. |
+| Lease "may cost more than double the cash price" | S6 | SUPPORTED |
+| FAQ: ask loan vs lease and total cost | S6 | PARTIAL — leave "total cost" untagged as advice. |
+| Sofa lasts 7–15 years | S7 | PARTIAL — source says "most couches"; reword to avoid a durability promise. |
+
+### (C) Needs owner confirmation
+
+NAP and hours · Spanish-speaking staff · fit-check/measuring service · sectional brands and in-stock models with photos · family-friendly fabrics · mattress trial/exchange/return terms · mattress brands, sizes, adjustable bases · delivery fee, timing, setup and haul-away per town · old-furniture haul-away fee · in-stock share, special-order lead time and deposit · financing/lease partners and terms · price ranges · 3 promises owners can keep every time · 2–3 Google reviews with permission · directions, parking, accessible entrance.
 
 ---
 
