@@ -3,58 +3,44 @@
 > STATUS: DRAFT — NOT FOR PUBLICATION. Human review required.
 > Bracketed `[CASA: …]` = store fact to fill from owners. `[S#]` = source tag (strip before publishing).
 
-## Flagged claims (fact-check 2026-11-27)
+## Flagged claims (fact-check 2026-11-27, rewrites applied same day)
 
-**Summary:** 7 sources checked. 3 support the draft as worded (S1, S3, S6), 3 only partly (S2, S5, S7), and 1 could not be fetched (S4). About 20 claims are unsourced. The biggest risks are the "no-credit-needed financing" wording and the delivery promises in the meta description, the H2 and the intro, none of which has a placeholder.
+### Still open — resolve before publishing
 
-### (A) Unsourced / not supported claims
-
-| Claim | Location | Verdict | Fix |
+| Claim | Location | Issue | Action |
 |---|---|---|---|
-| Meta: "Delivery across NWA, no-credit-needed financing options, and help picking the right fit" | Page metadata | UNSOURCED, implied promise | Fill from owners or cut. Don't call lease-to-own "financing": Acima states its lease "is not a loan, credit, or financing" (S6). |
-| Intro names Springdale, Rogers, Bentonville, Fayetteville, Lowell, Siloam Springs | Intro | UNSOURCED, implied service area | Tie to confirmed delivery towns, or say "shoppers around NWA". |
-| H2 "Delivery across Northwest Arkansas" | Delivery | UNSOURCED, implied promise | Keep only if owners confirm towns; else "Delivery". |
-| "Premier Casa offers no-credit-needed options" | Financing | UNSOURCED, legal risk | Placeholder comes after an assertion; rewrite as "[CASA: options]". Avoid "no credit needed" unless the partner's own terms say exactly that. Owner/legal check on Arkansas lease-to-own. |
-| H2 "Financing without the fine-print surprise" | Financing | Implied promise / legal risk | Neutral heading: "How payment plans work". |
-| "A sectional is the biggest piece most homes buy" | Sectionals | UNSOURCED | "One of the biggest pieces you'll buy." |
-| Chaise side "the most common ordering mistake" | Sectionals step 3 | UNSOURCED | "A common mistake." |
-| L/U/modular descriptions; modular "easier to carry through tight doors" | Sectionals step 3 | UNSOURCED, low risk | Hedge ("often easier"). |
-| Taller → deeper seats; shorter → shallower | Sectionals step 4 | Partly in S1 | Cite [S1]; reword "shorter" half to S1's "shallower seats support upright sitting". |
-| Performance fabrics clean with water/mild soap | Fabric | UNSOURCED product claim | Hedge or cite a specific line's spec sheet. |
-| Leather / tight-weave claims | Fabric | UNSOURCED | Hedge ("tends to") or cite a care guide. |
-| Cleaning codes W, S, W/S, X | Fabric | UNSOURCED (real codes) | Add source or define each code. |
-| Sleep-position table | Mattresses | UNSOURCED | "Many sleepers find…" or cite Sleep Foundation (fetch blocked). |
-| Bulky-item pickup rules | Delivery | UNSOURCED | Link each city's sanitation page or cut. |
-| Deferred interest "charged back to day one" | Financing | UNSOURCED, supportable | Cite CFPB: https://www.consumerfinance.gov/ask-cfpb/i-got-a-credit-card-promising-no-interest-for-a-purchase-if-i-pay-in-full-within-12-months-how-does-this-work-en-40/ ; drop "installment loan" from that line. |
-| "Lease-to-own: not a loan" | Financing | Untagged; S6 supports | Move [S6] tag here; attribute quote to Acima or generalize if partner differs. |
-| FAQ "Usually [fits], because sectionals arrive as separate pieces" | FAQ | UNSOURCED | "Often, because most sectionals come in pieces, but large sections can still be tight." |
-| RAF/LAF naming convention | FAQ | UNSOURCED (hedged) | Keep hedge or cite a manufacturer diagram. |
-| "Performance fabric or leather, in a tight weave, with a W or W/S code" | FAQ | UNSOURCED; leather has no weave/code | "Performance fabric with a W or W/S code and tight weave, or leather if scratches are acceptable." |
+| Mattress trials typically run at least 3–4 months; return windows often 30 days | Mattresses; FAQ | S4 (Sleep Foundation) could not be fetched (403) | Open S4 by hand and confirm wording, or cut the sentence |
+| Sleep-position guidance (table) | Mattresses | Hedged ("many sleepers find"), still unsourced | Add a sleep-medicine or Sleep Foundation source, or accept as general advice |
+| Fabric guidance (performance fabric, leather, weave) | Fabric; FAQ | Hedged, still unsourced | Cite the care guide of a line Casa actually carries |
+| Cleaning codes W / S / W/S / X definitions | Fabric | Industry convention, unsourced | Cite a manufacturer or upholstery-care source |
+| Chaise naming (right-arm facing) | Sectionals; FAQ | Hedged, unsourced | Cite one manufacturer's RAF/LAF diagram |
+| Lease-to-own quote is Acima's | Financing | Accurate for Acima only | If Casa's lease partner is different, quote that partner's disclosure instead |
+| Lease-to-own legality/terms in Arkansas | Financing | Not checked | Owner + legal check before publishing any lease or "no credit" wording |
 
-### (B) Sourced claims
+### Needs owner confirmation
 
-| Claim | Source | Verdict |
-|---|---|---|
-| L-shaped 100–120 in per side, 36–40 in deep | S1 | SUPPORTED |
-| Overall lengths 94–156 in "across all shapes" | S2 | PARTIAL — Wayfair says "many sectionals"; reword. |
-| 30–36 in walkways; 14–18 in to coffee table | S3 | SUPPORTED |
-| Seat depth 21–23 in | S1 | SUPPORTED |
-| Trials ≥3–4 months; returns often 30 days | S4 | COULD NOT FETCH (403) — check by hand. |
-| 16 CFR 1633, on/after July 1, 2007, label | S5 | PARTIAL — standard and label supported; date not in S5 or eCFR §1633.1; rule also covers renovated mattresses. Confirm date in 71 FR 13498. |
-| Lease "may cost more than double the cash price" | S6 | SUPPORTED |
-| FAQ: ask loan vs lease and total cost | S6 | PARTIAL — leave "total cost" untagged as advice. |
-| Sofa lasts 7–15 years | S7 | PARTIAL — source says "most couches"; reword to avoid a durability promise. |
+NAP and hours · Spanish-speaking staff · fit-check/measuring service · sectional brands and in-stock models with photos · family-friendly fabrics · mattress trial/exchange/return terms · mattress brands, sizes, adjustable bases · delivery towns, fee, timing, setup and haul-away per town · old-furniture haul-away fee · in-stock share, special-order lead time and deposit · payment-plan partners and terms · price ranges · 3 promises owners can keep every time · 2–3 Google reviews with permission · directions, parking, accessible entrance.
 
-### (C) Needs owner confirmation
+### Resolved by rewrite
 
-NAP and hours · Spanish-speaking staff · fit-check/measuring service · sectional brands and in-stock models with photos · family-friendly fabrics · mattress trial/exchange/return terms · mattress brands, sizes, adjustable bases · delivery fee, timing, setup and haul-away per town · old-furniture haul-away fee · in-stock share, special-order lead time and deposit · financing/lease partners and terms · price ranges · 3 promises owners can keep every time · 2–3 Google reviews with permission · directions, parking, accessible entrance.
+- Meta description: removed the delivery and "no-credit-needed financing" promises.
+- Intro: town list replaced with "around Northwest Arkansas"; delivery towns now come only from the owner-filled table.
+- H2 "Delivery across Northwest Arkansas" → "Delivery".
+- Financing: removed the "Premier Casa offers no-credit-needed options" assertion; H2 → "How payment plans work"; lease-to-own no longer called financing; [S6] moved to "not a loan"; deferred-interest explanation now cites CFPB [S8] and applies to store cards only.
+- "Biggest piece most homes buy" → "one of the biggest pieces you'll buy"; "most common ordering mistake" → "a common mistake".
+- Seat depth / height advice reworded to match S1 and tagged.
+- Sectional lengths: "across all shapes" → "many sectionals" (S2).
+- Sofa lifespan: "a well-built sofa" → "most couches" (S7).
+- Federal mattress standard: removed the unverified July 1, 2007 date; kept the 16 CFR 1633 standard and label requirement (S5).
+- Bulky-item pickup: changed to advice to ask the city (no factual claim).
+- FAQ fit answer hedged; FAQ fabric answer fixed (leather has no weave or cleaning code).
 
 ---
 
 ## Page metadata
 
 - **Title tag (≤60 chars):** Sectional Sofas & Mattresses in Springdale, AR | Premier Casa
-- **Meta description (≤155 chars):** Shop sectionals, sofas and mattresses at Premier Casa in Springdale. Delivery across NWA, no-credit-needed financing options, and help picking the right fit.
+- **Meta description (≤155 chars):** Shop sectionals, sofas and mattresses at Premier Casa in Springdale, AR. Measuring tips, mattress advice and clear answers on delivery and payment plans.
 - **URL:** /springdale-ar-sectionals-mattresses
 - **Primary queries:** sectional sofas Springdale AR · furniture store near me (Springdale/NWA) · mattress store Springdale AR
 
@@ -67,7 +53,7 @@ NAP and hours · Spanish-speaking staff · fit-check/measuring service · sectio
 | Fabrics for kids & pets | Gap: 11 of 11 skip it; Reddit questions on pet-proof sectionals |
 | Mattress by sleep position + trial terms | Gap: 11 of 11 skip sleep position; only 1 page states trial terms |
 | Delivery & haul-away by town | Gap: none publish fees; NWA Reddit asks about delivery and mattress disposal |
-| Financing explained plainly | 8 of 9 mention financing, few explain it; Reddit lease-to-own warnings |
+| Payment plans explained plainly | 8 of 9 mention financing, few explain it; Reddit lease-to-own warnings |
 | Price ranges | Gap: none give ranges; "affordable furniture NWA" questions |
 | In-stock vs special order | Gap: 11 of 11 skip lead times |
 | FAQ + FAQPage schema | Gap: 0 of 11 use FAQPage schema |
@@ -77,77 +63,79 @@ NAP and hours · Spanish-speaking staff · fit-check/measuring service · sectio
 # Sectional Sofas, Furniture & Mattresses in Springdale, AR
 
 **Premier Casa Furniture & Mattress** · [CASA: street address], Springdale, AR [CASA: ZIP] · [CASA: phone]
-Open [CASA: days and hours] · Se habla español [CASA: confirm]
+Open [CASA: days and hours] · [CASA: "Se habla español" only if confirmed]
 
-You're furnishing a new place, or replacing a couch that's finally given out. Either way, you want to know three things before you drive over: will it fit, will it hold up, and what will it really cost delivered. This page answers those questions for shoppers in Springdale, Rogers, Bentonville, Fayetteville, Lowell and Siloam Springs.
+You're furnishing a new place, or replacing a couch that's finally given out. Either way, you want to know three things before you drive over: will it fit, will it hold up, and what will it really cost delivered. This page answers those questions for shoppers in Springdale and around Northwest Arkansas.
 
 ## Sectional sofas in Springdale: get the fit right first
 
-A sectional is the biggest piece most homes buy, and the easiest to get wrong. Measure before you shop.
+A sectional is one of the biggest pieces you'll buy, and one of the easiest to get wrong. Measure before you shop.
 
-**1. Measure the room.** L-shaped sectionals commonly run about 100–120 inches per side and 36–40 inches deep [S1]. Across all shapes, overall lengths range from about 94 to 156 inches [S2]. Leave 30–36 inches for walkways and 14–18 inches between the sofa and the coffee table [S3].
+**1. Measure the room.** Most L-shaped sectionals measure about 100–120 inches per side and 36–40 inches deep [S1]. Many sectionals range from about 94 to 156 inches wide, depending on the configuration [S2]. Leave 30–36 inches for walkways and 14–18 inches between the sofa and the coffee table [S3].
 
 **2. Measure the path in.** Check the width and height of every door, hallway and stair turn the pieces will pass through. Measure each piece on its own, not just the assembled sectional. [CASA: does the store measure for customers, or offer a fit check before delivery?]
 
 **3. Pick the configuration.**
 - **L-shape:** two sections meeting at a corner. Good for corner walls.
-- **Chaise sectional:** a sofa with one extended seat. Decide which side the chaise goes on (left-arm or right-arm facing) before you order. That's the most common ordering mistake. [VERIFY]
-- **U-shape:** wraps three sides. Best for large family rooms.
-- **Modular:** separate pieces you can rearrange, and easier to carry through tight doors.
+- **Chaise sectional:** a sofa with one extended seat. Decide which side the chaise goes on before you order. Getting it backwards is a common mistake.
+- **U-shape:** wraps three sides. Suits larger family rooms.
+- **Modular:** separate pieces you can rearrange, and often easier to carry through tight doors.
 
-**4. Sit on it.** Usable seat depth on most sofas is about 21–23 inches [S1]. Taller people often prefer deeper seats; shorter people often prefer shallower ones. [VERIFY]
+**4. Sit on it.** Average usable seat depth is about 21–23 inches [S1]. Tall or long-legged buyers often prefer a deeper seat; a shallower seat supports sitting upright [S1].
 
 [CASA: sectional brands carried, plus 2–3 in-stock models with photos]
 
 ### Fabric for kids and pets
 
-- **Performance fabrics** resist stains and clean up with water or mild soap. [VERIFY: cite a fabric standard or manufacturer]
-- **Leather** wipes clean and doesn't hold pet hair, but claws can scratch it. [VERIFY]
-- **Tight weaves** hold up to claws better than loose, nubby weaves. [VERIFY]
-- Check the cleaning code on the tag (W, S, W/S, X) before you buy. [VERIFY]
+- **Performance fabrics** are made to resist stains. Follow the maker's cleaning instructions.
+- **Leather** tends to wipe clean and doesn't trap pet hair, but claws can scratch it.
+- **Tight weaves** tend to hold up to claws better than loose, nubby weaves.
+- **Check the cleaning code** on the tag before you buy: W (water-based cleaner), S (solvent cleaner only), W/S (either), X (vacuum or brush only).
 
 [CASA: which fabrics or lines the store recommends for families]
 
 ## Mattresses in Springdale: match the bed to how you sleep
 
-| How you sleep | What usually helps | Why |
+Many sleepers find these starting points useful. Your own comfort matters more than any chart.
+
+| How you sleep | Many sleepers prefer | Why |
 |---|---|---|
-| Side | Softer to medium feel | Lets shoulders and hips sink in [VERIFY] |
-| Back | Medium to medium-firm | Supports the lower back [VERIFY] |
-| Stomach | Firmer | Keeps hips from sagging [VERIFY] |
-| Combination / couples | Medium; hybrid or pocketed coils | Easier to move; less motion transfer [VERIFY] |
+| Side | Softer to medium feel | Lets shoulders and hips sink in |
+| Back | Medium to medium-firm | Supports the lower back |
+| Stomach | Firmer | Keeps hips from sagging |
+| Combination / couples | Medium; hybrid or pocketed coils | Easier to move; less motion transfer |
 
 Lie on a mattress for several minutes, in the position you actually sleep in, before you decide.
 
 **Trials and returns.** Mattress trials typically run at least 3–4 months, while ordinary store return windows are often only 30 days [S4]. Ask for the policy in writing. Premier Casa's policy: [CASA: trial / comfort exchange / return terms, or "all sales final" — state plainly].
 
-**Safety label.** Mattresses made or imported on or after July 1, 2007 must meet the federal open-flame standard (16 CFR Part 1633) and carry a label saying so [S5].
+**Safety label.** Mattresses sold in the U.S. must meet the federal open-flame standard (16 CFR Part 1633) and carry a label saying so [S5].
 
 [CASA: mattress brands, sizes, and adjustable bases carried]
 
-## Delivery across Northwest Arkansas
+## Delivery
+
+[CASA: list only the towns the store actually delivers to]
 
 | Town | Delivery fee | Typical timing | Setup & haul-away |
 |---|---|---|---|
 | Springdale | [CASA] | [CASA] | [CASA] |
-| Rogers / Lowell | [CASA] | [CASA] | [CASA] |
-| Bentonville | [CASA] | [CASA] | [CASA] |
-| Fayetteville | [CASA] | [CASA] | [CASA] |
-| Siloam Springs | [CASA] | [CASA] | [CASA] |
+| [CASA: town] | [CASA] | [CASA] | [CASA] |
+| [CASA: town] | [CASA] | [CASA] | [CASA] |
 
-**Old mattress or couch?** [CASA: does the store haul it away, and for what fee?] Otherwise, check your city's bulky-item pickup rules before the delivery date. [VERIFY: link each city's sanitation page]
+**Old mattress or couch?** [CASA: does the store haul it away, and for what fee?] If not, ask your city's sanitation department about bulky-item pickup before your delivery date.
 
 ## In stock vs special order
 
-- **In stock:** [CASA: what share of the floor goes home this week]
+- **In stock:** [CASA: what share of the floor can go home this week]
 - **Special order:** [CASA: typical weeks of lead time, deposit required]
 
-## Financing without the fine-print surprise
+## How payment plans work
 
-Premier Casa offers no-credit-needed options [CASA: confirm current partners and terms]. Before you sign, know which kind of plan you're getting:
+Premier Casa's payment options: [CASA: partners and terms, confirmed by owners]. Before you sign, know which kind of plan you're getting:
 
-- **Promotional credit card / installment loan:** a loan. Ask whether interest is *deferred* (charged back to day one if the balance isn't paid in time) or truly 0%. [VERIFY]
-- **Lease-to-own:** not a loan. You rent until you own, and the total can be far above the cash price. One major provider says its lease "may cost more than double the cash price" over 12 months [S6].
+- **Store credit card with a promotional period:** this is credit. Ask whether the offer is *deferred interest*. With deferred interest, if the balance isn't paid in full by the end of the promotion, interest is charged back to the original purchase date [S8].
+- **Lease-to-own:** not a loan [S6]. You make lease payments until you own the item, and the total can be well above the cash price. Acima, one major provider, says its standard 12-month agreement "may cost more than double the cash price" [S6].
 - Ask for the **total cost if you take the full term**, not just the payment.
 
 ## What it costs
@@ -157,11 +145,11 @@ Premier Casa offers no-credit-needed options [CASA: confirm current partners and
 - Sofa + loveseat sets: $[ ]–$[ ]
 - Queen mattresses: $[ ]–$[ ]
 
-A well-built sofa typically lasts about 7–15 years, depending on frame and cushion fill [S7]. Ask what the frame is made of and what's inside the cushions.
+Most couches last about 7–15 years, depending on the frame, the cushion fill and how hard they're used [S7]. Ask what the frame is made of and what's inside the cushions.
 
 ## Why shop Premier Casa
 
-[CASA: 3 specific promises the owners can keep every time. Examples to choose from: bilingual sales staff; same-week delivery from stock; help with financing applications in Spanish. Do not publish any promise the owners can't fulfill.]
+[CASA: 3 specific promises the owners can keep every time. Examples to choose from: bilingual sales staff; same-week delivery from stock; help with payment-plan applications in Spanish. Do not publish any promise the owners can't fulfill.]
 
 Reviews: [CASA: embed 2–3 real Google reviews with permission/attribution]
 
@@ -170,13 +158,13 @@ Reviews: [CASA: embed 2–3 real Google reviews with permission/attribution]
 ## Frequently asked questions
 
 **Will a sectional fit through my door?**
-Usually, because sectionals arrive as separate pieces. Measure each piece's height, depth and width against your narrowest door, hallway and stair turn. [CASA: offer to check measurements]
+Often, because most sectionals come in separate pieces, but large pieces can still be tight. Measure each piece's height, depth and width against your narrowest door, hallway and stair turn. [CASA: offer to check measurements]
 
 **Which side should the chaise be on?**
-Stand facing the sofa. If the chaise is on your right, it's usually called "right-arm facing." Naming conventions vary by manufacturer, so confirm on the order. [VERIFY]
+Stand facing the sofa. If the chaise is on your right, it's usually called "right-arm facing." Naming varies by manufacturer, so confirm on the order.
 
 **What's the best sectional fabric for dogs and kids?**
-Performance fabric or leather, in a tight weave, with a W or W/S cleaning code. [VERIFY]
+A tightly woven performance fabric with a W or W/S cleaning code, or leather if you can live with some scratches.
 
 **How long is the mattress trial?**
 [CASA: store policy]. Industry trials typically run at least 3–4 months [S4].
@@ -188,9 +176,9 @@ Performance fabric or leather, in a tight weave, with a W or W/S cleaning code. 
 [CASA]
 
 **Can I buy without credit?**
-[CASA: options]. Ask whether the plan is a loan or a lease, and the total cost over the full term [S6].
+[CASA: options]. Ask whether the plan is credit or a lease [S6], and what the total cost is over the full term.
 
-**Is there someone who speaks Spanish?**
+**Does anyone there speak Spanish?**
 [CASA: confirm]
 
 ### FAQPage schema (fill after answers are final)
@@ -215,10 +203,11 @@ Also add `FurnitureStore` LocalBusiness schema with name, address, phone, hours 
 - [S1] Adorncroft sofa size guide — https://adorncroft.com/blog/sofa-size-guide/
 - [S2] Wayfair, How to measure for a sectional — https://www.wayfair.com/sca/ideas-and-advice/guides/how-to-measure-for-a-sectional-sofa-T1275
 - [S3] Chocolatta, Measure living room for a sectional — https://www.chocolattafurniture.com/blog/measure-living-room-for-a-sectional
-- [S4] Sleep Foundation, Mattress trial periods — https://www.sleepfoundation.org/mattress-information/mattress-trial-periods
+- [S4] Sleep Foundation, Mattress trial periods — https://www.sleepfoundation.org/mattress-information/mattress-trial-periods (NOT YET VERIFIED — fetch blocked)
 - [S5] CPSC textile/bedding guide (16 CFR 1632/1633) — https://www.cpsc.gov/s3fs-public/Guide-to-US-Apparel-and-Household-Textiles.pdf
 - [S6] Acima, How it works — https://www.acima.com/en/how-it-works
 - [S7] Couch Disposal Plus, How long should a couch last — https://couchdisposalplus.com/blog/home-cleaning/how-long-should-a-couch-last/
+- [S8] CFPB, No-interest-if-paid-in-full promotions — https://www.consumerfinance.gov/ask-cfpb/i-got-a-credit-card-promising-no-interest-for-a-purchase-if-i-pay-in-full-within-12-months-how-does-this-work-en-40/
 
 ## Research inputs
 
